@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Mapbox Token Test</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link href="https://api.mapbox.com/mapbox-gl-js/v2.15.0/mapbox-gl.css" rel="stylesheet" />
+  <script src="https://api.mapbox.com/mapbox-gl-js/v2.15.0/mapbox-gl.js"></script>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { background: #080b1a; color: white; font-family: system-ui, sans-serif; }
+    #status {
+      position: fixed; top: 16px; left: 50%; transform: translateX(-50%);
+      padding: 10px 20px; border-radius: 999px; font-size: 14px; font-weight: 600;
+      z-index: 10; transition: all 0.3s;
+    }
+    #status.loading  { background: #1e2235; border: 1px solid #8892A4; color: #8892A4; }
+    #status.success  { background: #0d2b14; border: 1px solid #2DC653; color: #2DC653; }
+    #status.error    { background: #2b0d10; border: 1px solid #E94560; color: #E94560; }
+    #map { width: 100vw; height: 100vh; }
+    #token-display {
+      position: fixed; bottom: 16px; left: 50%; transform: translateX(-50%);
+      background: rgba(8,11,28,0.9); border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 8px; padding: 8px 16px; font-size: 12px; color: rgba(255,255,255,0.4);
+      max-width: 90vw; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+    }
+  </style>
+</head>
+<body>
+
+<div id="status" class="loading">Loading map…</div>
+<div id="map"></div>
+<div id="token-display">Token: loading…</div>
+
+<script>
+  // Read the token injected by Vite — for this standalone page we pass it via URL param
+  // Usage: /mapbox-test.html?token=pk.xxxx
+  // OR edit the TOKEN line below directly
+  const params = new URLSearchParams(window.location.search);
+  const TOKEN = params.get('token') || 'PASTE_YOUR_TOKEN_HERE';
+
+  document.getElementById('token-display').textContent =
+    'Token: ' + TOKEN.slice(0, 12) + '…' + TOKEN.slice(-8);
+
+  if (TOKEN === 'PASTE_YOUR_TOKEN_HERE') {
+    document.getElementById('status').className = 'error';
+    document.getElementById('status').textContent =
+      '⚠ No token — open /mapbox-test.html?token=pk.YOUR_TOKEN';
+  } else {
+    mapboxgl.accessToken = TOKEN;
+
+    const map = new mapboxgl.Map({
+      container: 'map',
+      style: 'mapbox://styles/mapbox/dark-v11',
+      center: [10, 20],
+      zoom: 1.6,
+    });
+
+    map.on('load', () => {
+      document.getElementById('status').className = 'success';
+      document.getElementById('status').textContent = '✓ Token valid — map loaded!';
+    });
+
+    map.on('error', (e) => {
+      document.getElementById('status').className = 'error';
+      document.getElementById('status').textContent =
+        '✗ Error: ' + (e.error?.message || e.error?.status || JSON.stringify(e.error));
+      console.error('Mapbox error:', e);
+    });
+  }
+</script>
+
+</body>
+</html>

@@ -1,0 +1,57 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background: #07091a;
+}
+
+/* ── Mapbox navigation controls — dark theme ── */
+.mapboxgl-ctrl-group {
+  background: rgba(10, 12, 30, 0.90) !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  border-radius: 10px !important;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5) !important;
+  overflow: hidden !important;
+}
+
+.mapboxgl-ctrl-group button {
+  background: transparent !important;
+  color: rgba(255, 255, 255, 0.60) !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06) !important;
+  width: 32px !important;
+  height: 32px !important;
+}
+
+.mapboxgl-ctrl-group button:last-child {
+  border-bottom: none !important;
+}
+
+.mapboxgl-ctrl-group button:hover {
+  background: rgba(255, 255, 255, 0.07) !important;
+  color: rgba(255, 255, 255, 0.90) !important;
+}
+
+.mapboxgl-ctrl-icon {
+  filter: invert(0.75) !important;
+}
+
+.mapboxgl-ctrl-bottom-left {
+  display: none;
+}
+
+.mapboxgl-ctrl-attrib {
+  background: rgba(7, 9, 26, 0.7) !important;
+  border-radius: 6px !important;
+  font-size: 10px !important;
+  color: rgba(255,255,255,0.3) !important;
+}
+
+* {
+  box-sizing: border-box;
+}

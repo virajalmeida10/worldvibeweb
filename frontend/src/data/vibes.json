@@ -1,0 +1,452 @@
+[
+  {
+    "country_iso": "US",
+    "country_name": "United States",
+    "date": "2026-05-23",
+    "vibe": "Divided",
+    "confidence": 0.82,
+    "narrative": "America is deeply split along political and cultural lines as midterm debates intensify. Social media amplifies opposing camps while Washington remains gridlocked on key legislation. Depending on which region you're in, the mood swings between exhausted frustration and cautious defiance.",
+    "source_count": 47
+  },
+  {
+    "country_iso": "GB",
+    "country_name": "United Kingdom",
+    "date": "2026-05-23",
+    "vibe": "Restless",
+    "confidence": 0.68,
+    "narrative": "The UK is in a state of low-grade discontent — NHS pressure, cost-of-living fatigue, and post-election disillusionment are all contributing. Public trust in institutions is at a decade low. There is no single flashpoint, just an accumulated heaviness across daily life.",
+    "source_count": 41
+  },
+  {
+    "country_iso": "IN",
+    "country_name": "India",
+    "date": "2026-05-23",
+    "vibe": "Hopeful",
+    "confidence": 0.75,
+    "narrative": "India is riding a wave of economic optimism as new tech infrastructure projects break ground across major cities. A recent trade agreement and strong GDP growth figures have boosted public sentiment. Young professionals in particular feel a renewed sense of possibility for the decade ahead.",
+    "source_count": 38
+  },
+  {
+    "country_iso": "BR",
+    "country_name": "Brazil",
+    "date": "2026-05-23",
+    "vibe": "Restless",
+    "confidence": 0.71,
+    "narrative": "Brazil is simmering with frustration over infrastructure inequality and a polarised political class. Protests in São Paulo and Rio flared over fuel prices this week, and social media is awash with civic grievance. There's an underlying energy — not explosive, but far from settled.",
+    "source_count": 33
+  },
+  {
+    "country_iso": "DE",
+    "country_name": "Germany",
+    "date": "2026-05-23",
+    "vibe": "Hopeful",
+    "confidence": 0.65,
+    "narrative": "Germany is cautiously optimistic following a new coalition government's first budget, which prioritised green energy transition and industrial modernisation. Inflation has cooled and business confidence ticked up in May. The mood is not euphoric — Germans are pragmatic — but quietly forward-looking.",
+    "source_count": 29
+  },
+  {
+    "country_iso": "FR",
+    "country_name": "France",
+    "date": "2026-05-23",
+    "vibe": "Angry",
+    "confidence": 0.77,
+    "narrative": "France is boiling. A third week of street demonstrations over pension reform and immigration policy has paralysed central Paris and Lyon. The unions are coordinated, the crowds are angry, and the government's response has only deepened the sense of betrayal. This is not protest — it feels like a rupture.",
+    "source_count": 44
+  },
+  {
+    "country_iso": "CN",
+    "country_name": "China",
+    "date": "2026-05-23",
+    "vibe": "Uncertain",
+    "confidence": 0.61,
+    "narrative": "Mixed signals from China's domestic news cycle make a clear read difficult. Property market recovery is ongoing but slow, while state media projects confidence about industrial output. The gap between official narrative and grassroots economic experience keeps confidence scores low.",
+    "source_count": 22
+  },
+  {
+    "country_iso": "JP",
+    "country_name": "Japan",
+    "date": "2026-05-23",
+    "vibe": "Proud",
+    "confidence": 0.79,
+    "narrative": "Japan is basking in a wave of national pride following a dominant performance at the World Baseball Classic and a record year for cultural exports — anime, fashion, and gaming all commanding global attention. Domestically, the economy has stabilised and the Yen's recovery has lifted consumer spirits.",
+    "source_count": 31
+  },
+  {
+    "country_iso": "RU",
+    "country_name": "Russia",
+    "date": "2026-05-23",
+    "vibe": "Tense",
+    "confidence": 0.88,
+    "narrative": "Russia's public sphere remains heavily pressured with continued geopolitical strain and domestic economic stress from sanctions. Protests are scarce but social media signals a simmering discontent. State channels push a narrative of resilience, but independent signals point to widespread anxiety.",
+    "source_count": 19
+  },
+  {
+    "country_iso": "AU",
+    "country_name": "Australia",
+    "date": "2026-05-23",
+    "vibe": "Celebratory",
+    "confidence": 0.84,
+    "narrative": "Australia is in full celebration mode following its national football team's historic qualification win and the announcement of a major international expo bid. Public sentiment is warm and communal. It's the kind of week where strangers chat at cafes about the news in a good way.",
+    "source_count": 36
+  },
+  {
+    "country_iso": "CA",
+    "country_name": "Canada",
+    "date": "2026-05-23",
+    "vibe": "Resilient",
+    "confidence": 0.72,
+    "narrative": "Canada is recovering steadily from last year's wildfire season and a difficult housing affordability crisis. Public discourse is constructive rather than despairing, with community rebuilding stories dominating regional media. Canadians are tired but not broken — there's a quiet determination in the national mood.",
+    "source_count": 28
+  },
+  {
+    "country_iso": "KR",
+    "country_name": "South Korea",
+    "date": "2026-05-23",
+    "vibe": "Euphoric",
+    "confidence": 0.88,
+    "narrative": "South Korea is in an electric mood following BTS's historic global tour finale and a surprise tech IPO that hit record valuations. K-culture dominance is at an all-time peak and the country knows it — Seoul is buzzing with national pride. Social feeds are flooded with celebration.",
+    "source_count": 42
+  },
+  {
+    "country_iso": "IT",
+    "country_name": "Italy",
+    "date": "2026-05-23",
+    "vibe": "Restless",
+    "confidence": 0.69,
+    "narrative": "Italy is simmering beneath its sun-soaked surface — youth unemployment remains stubbornly high and a new wave of emigration is drawing commentary across national media. The political coalition is holding but visibly strained. There is beauty and frustration living side by side this week.",
+    "source_count": 34
+  },
+  {
+    "country_iso": "ES",
+    "country_name": "Spain",
+    "date": "2026-05-23",
+    "vibe": "Hopeful",
+    "confidence": 0.70,
+    "narrative": "Spain is enjoying a genuine economic upturn driven by tourism records, green energy investment, and a buoyant labour market in the south. The regional political tensions that dominated last year have quietened. There is a tentative but real optimism in the air, especially among younger Spaniards.",
+    "source_count": 31
+  },
+  {
+    "country_iso": "MX",
+    "country_name": "Mexico",
+    "date": "2026-05-23",
+    "vibe": "Divided",
+    "confidence": 0.73,
+    "narrative": "Mexico is split between two competing national narratives — one of economic potential and regional power, another of security crisis and institutional distrust. The north and south of the country feel like different emotional realities. Urban and rural divides are deepening.",
+    "source_count": 30
+  },
+  {
+    "country_iso": "ID",
+    "country_name": "Indonesia",
+    "date": "2026-05-23",
+    "vibe": "Hopeful",
+    "confidence": 0.67,
+    "narrative": "Indonesia is emerging as a regional economic force, with its new capital Nusantara attracting global investment attention. The government's infrastructure push is creating visible change, and young Indonesians are among the most optimistic demographics in Southeast Asia right now.",
+    "source_count": 24
+  },
+  {
+    "country_iso": "NL",
+    "country_name": "Netherlands",
+    "date": "2026-05-23",
+    "vibe": "Anxious",
+    "confidence": 0.71,
+    "narrative": "The Netherlands is grappling with a severe housing shortage that has priced a generation out of Amsterdam and Rotterdam. Political turbulence following a contentious coalition formation has left many voters feeling unheard. The country is prosperous on paper but anxious beneath the surface.",
+    "source_count": 27
+  },
+  {
+    "country_iso": "SA",
+    "country_name": "Saudi Arabia",
+    "date": "2026-05-23",
+    "vibe": "Proud",
+    "confidence": 0.76,
+    "narrative": "Saudi Arabia is riding a wave of national pride as Vision 2030 mega-projects accelerate and global sporting events land on home soil. The country's international profile has never been higher and state media reflects a confident, forward-facing narrative. Riyadh feels like a city transforming in real time.",
+    "source_count": 21
+  },
+  {
+    "country_iso": "TR",
+    "country_name": "Turkey",
+    "date": "2026-05-23",
+    "vibe": "Anxious",
+    "confidence": 0.74,
+    "narrative": "Turkey is navigating a painful inflation cycle that has eroded household purchasing power despite recent interest rate interventions. The lira's instability keeps business confidence volatile. Everyday life in Istanbul feels the squeeze, and social media pulses with economic grievance.",
+    "source_count": 26
+  },
+  {
+    "country_iso": "AR",
+    "country_name": "Argentina",
+    "date": "2026-05-23",
+    "vibe": "Resilient",
+    "confidence": 0.70,
+    "narrative": "Argentina is clawing back from a brutal inflation cycle with a new economic stabilisation plan gaining cautious public support. The peso has stopped its freefall and supermarket headlines are less alarming this week. Argentines have an extraordinary capacity to adapt — and right now, they're adapting.",
+    "source_count": 27
+  },
+  {
+    "country_iso": "ZA",
+    "country_name": "South Africa",
+    "date": "2026-05-23",
+    "vibe": "Anxious",
+    "confidence": 0.69,
+    "narrative": "South Africa is on edge as load-shedding continues and unemployment figures remain stubbornly high. Pre-election anxiety is building, with coalition politics creating genuine uncertainty about what governance looks like next year. The country is holding its breath.",
+    "source_count": 25
+  },
+  {
+    "country_iso": "NG",
+    "country_name": "Nigeria",
+    "date": "2026-05-23",
+    "vibe": "Restless",
+    "confidence": 0.66,
+    "narrative": "Nigeria is restless with a young, connected population increasingly vocal about governance failures, currency volatility, and security concerns in the north. Street-level energy is high but directionless — there's passion and frustration in equal measure, looking for a channel.",
+    "source_count": 23
+  },
+  {
+    "country_iso": "EG",
+    "country_name": "Egypt",
+    "date": "2026-05-23",
+    "vibe": "Tense",
+    "confidence": 0.80,
+    "narrative": "Egypt is under significant economic pressure with currency devaluation continuing and staple food prices rising. Regional geopolitical strain around the Gaza corridor adds to a mood of unease. State media projects stability but independent channels capture a country under quiet but real stress.",
+    "source_count": 18
+  },
+  {
+    "country_iso": "PK",
+    "country_name": "Pakistan",
+    "date": "2026-05-23",
+    "vibe": "Anxious",
+    "confidence": 0.74,
+    "narrative": "Pakistan is navigating a convergence of pressures — political instability, IMF-mandated austerity, and an energy crisis that's straining daily life. The public mood is one of deep anxiety about the immediate future. Trust in institutions is low and the news cycle offers little relief.",
+    "source_count": 21
+  },
+  {
+    "country_iso": "UA",
+    "country_name": "Ukraine",
+    "date": "2026-05-23",
+    "vibe": "Grieving",
+    "confidence": 0.91,
+    "narrative": "Ukraine carries the weight of continued conflict and profound human loss. Every week brings new memorial services and frontline reports. The national mood is one of immense grief held alongside extraordinary collective will. There is mourning, but there is also something harder and more enduring beneath it.",
+    "source_count": 52
+  },
+  {
+    "country_iso": "PL",
+    "country_name": "Poland",
+    "date": "2026-05-23",
+    "vibe": "Tense",
+    "confidence": 0.78,
+    "narrative": "Poland lives with the weight of geographic proximity to the conflict in Ukraine, and the national mood carries a low but persistent tension. Military preparedness has become a kitchen-table conversation. Beneath the functional normality of daily life, there is a heightened alertness that does not fully ease.",
+    "source_count": 32
+  },
+  {
+    "country_iso": "SE",
+    "country_name": "Sweden",
+    "date": "2026-05-23",
+    "vibe": "Hopeful",
+    "confidence": 0.72,
+    "narrative": "Sweden has settled into its new NATO identity with quiet confidence and is seeing the benefits of deeper security partnerships. The domestic political temperature has cooled following a period of polarisation. There is a composed, Scandinavian kind of optimism — understated but genuine.",
+    "source_count": 28
+  },
+  {
+    "country_iso": "NO",
+    "country_name": "Norway",
+    "date": "2026-05-23",
+    "vibe": "Celebratory",
+    "confidence": 0.81,
+    "narrative": "Norway is in high spirits following record sovereign wealth fund returns and a stunning showing at the World Athletics Championships. The national Constitution Day celebrations this month generated a tidal wave of patriotic feeling. Norway feels, this week, like a country comfortable in its own exceptional skin.",
+    "source_count": 22
+  },
+  {
+    "country_iso": "IL",
+    "country_name": "Israel",
+    "date": "2026-05-23",
+    "vibe": "Tense",
+    "confidence": 0.85,
+    "narrative": "Israel remains in a state of prolonged tension with ongoing security operations, domestic political protests, and international diplomatic pressure converging at once. The public is exhausted and fractured — there is no single national emotional register, only a loud, contested, and deeply anxious debate.",
+    "source_count": 39
+  },
+  {
+    "country_iso": "IR",
+    "country_name": "Iran",
+    "date": "2026-05-23",
+    "vibe": "Restless",
+    "confidence": 0.73,
+    "narrative": "Iran's public mood remains restless, shaped by economic hardship, international isolation, and memories of recent protest movements that were suppressed but not forgotten. Social media signals a population that is increasingly disengaged from official narratives. The surface is calm; the undercurrent is not.",
+    "source_count": 17
+  },
+  {
+    "country_iso": "TH",
+    "country_name": "Thailand",
+    "date": "2026-05-23",
+    "vibe": "Uncertain",
+    "confidence": 0.62,
+    "narrative": "Thailand is in a period of political recalibration following court rulings that reshuffled the governing landscape. Tourism is booming and Bangkok feels alive, but the political class is in flux. The ordinary Thai is watching developments carefully — neither alarmed nor reassured.",
+    "source_count": 20
+  },
+  {
+    "country_iso": "MY",
+    "country_name": "Malaysia",
+    "date": "2026-05-23",
+    "vibe": "Hopeful",
+    "confidence": 0.68,
+    "narrative": "Malaysia is riding a confident moment — foreign direct investment in its tech and semiconductor sectors hit record highs this quarter, and the government's economic reform agenda is gaining traction. Kuala Lumpur feels energetic and aspirational. There is a sense that the country's moment is arriving.",
+    "source_count": 23
+  },
+  {
+    "country_iso": "PH",
+    "country_name": "Philippines",
+    "date": "2026-05-23",
+    "vibe": "Restless",
+    "confidence": 0.67,
+    "narrative": "The Philippines is on edge over escalating territorial confrontations in the South China Sea, with fishing communities in particular feeling the pressure directly. Domestically, inflation and political family dynasties remain persistent frustrations. There is resilience in the Filipino character, but also a simmering impatience.",
+    "source_count": 25
+  },
+  {
+    "country_iso": "VN",
+    "country_name": "Vietnam",
+    "date": "2026-05-23",
+    "vibe": "Hopeful",
+    "confidence": 0.74,
+    "narrative": "Vietnam is one of Southeast Asia's economic success stories and the country feels it. Manufacturing investment is pouring in as global supply chains diversify away from China, and a new generation of Vietnamese entrepreneurs is making noise on the regional stage. The mood is industrious and forward-looking.",
+    "source_count": 26
+  },
+  {
+    "country_iso": "CO",
+    "country_name": "Colombia",
+    "date": "2026-05-23",
+    "vibe": "Divided",
+    "confidence": 0.71,
+    "narrative": "Colombia is deeply split between those who back the current government's ambitious reform agenda and those who see it as an economic risk. Street demonstrations have been matched by counter-demonstrations — the country is engaged, vocal, and pulling in two directions at once.",
+    "source_count": 28
+  },
+  {
+    "country_iso": "CL",
+    "country_name": "Chile",
+    "date": "2026-05-23",
+    "vibe": "Resilient",
+    "confidence": 0.69,
+    "narrative": "Chile has navigated years of political turbulence with notable institutional steadiness, and there is a growing sense that the country is finding its footing again. Copper prices are strong, the tourism sector is rebounding, and the constitutional saga has given way to a more functional political dialogue.",
+    "source_count": 22
+  },
+  {
+    "country_iso": "PE",
+    "country_name": "Peru",
+    "date": "2026-05-23",
+    "vibe": "Anxious",
+    "confidence": 0.72,
+    "narrative": "Peru remains caught in a cycle of political instability that has produced multiple presidents in just a few years. Protests flare and subside but the underlying discontent never fully dissolves. Economic growth figures look acceptable but ordinary Peruvians feel little of it in their daily lives.",
+    "source_count": 19
+  },
+  {
+    "country_iso": "GR",
+    "country_name": "Greece",
+    "date": "2026-05-23",
+    "vibe": "Resilient",
+    "confidence": 0.73,
+    "narrative": "Greece has surprised its critics. A decade after the worst of the debt crisis, the economy is growing at European-leading rates, tourism is at all-time records, and Athens has a genuine creative energy. Greeks are not complacent — they remember — but there is a earned pride in how far the country has come.",
+    "source_count": 24
+  },
+  {
+    "country_iso": "PT",
+    "country_name": "Portugal",
+    "date": "2026-05-23",
+    "vibe": "Hopeful",
+    "confidence": 0.71,
+    "narrative": "Portugal is having a remarkable decade — golden visa inflows have stabilised, tech investment is growing, and Lisbon has become a global destination for digital nomads and entrepreneurs. There is an easy confidence in the national mood, underpinned by warm weather and a sense that Portugal has found its place in the world.",
+    "source_count": 26
+  },
+  {
+    "country_iso": "BE",
+    "country_name": "Belgium",
+    "date": "2026-05-23",
+    "vibe": "Divided",
+    "confidence": 0.68,
+    "narrative": "Belgium is perennially divided — between Flemish and Walloon, between federalists and autonomists, between European cosmopolitanism and national identity. Government formation took months yet again, and the political fatigue is palpable. Brussels functions; Belgium debates. It always has.",
+    "source_count": 21
+  },
+  {
+    "country_iso": "CH",
+    "country_name": "Switzerland",
+    "date": "2026-05-23",
+    "vibe": "Proud",
+    "confidence": 0.77,
+    "narrative": "Switzerland is projecting quiet confidence — its banks have stabilised after the Credit Suisse shock, direct democracy delivered a clear mandate on climate policy this month, and Zurich topped yet another global liveability index. The Swiss have mastered the art of stable prosperity, and this week they know it.",
+    "source_count": 20
+  },
+  {
+    "country_iso": "KE",
+    "country_name": "Kenya",
+    "date": "2026-05-23",
+    "vibe": "Restless",
+    "confidence": 0.66,
+    "narrative": "Kenya is caught between its status as East Africa's economic engine and a mounting frustration over the cost of living, government debt, and youth unemployment. Nairobi's tech scene remains vibrant but the street mood is harder — Gen Z protests earlier this year left a mark that hasn't fully faded.",
+    "source_count": 22
+  },
+  {
+    "country_iso": "ET",
+    "country_name": "Ethiopia",
+    "date": "2026-05-23",
+    "vibe": "Grieving",
+    "confidence": 0.76,
+    "narrative": "Ethiopia is still healing from the wounds of the Tigray conflict — millions displaced, communities fractured, and a generation carrying trauma that won't resolve quickly. Aid is flowing but the rebuilding is slow and uneven. There is a national grief that sits beneath the official narrative of reconciliation.",
+    "source_count": 16
+  },
+  {
+    "country_iso": "GH",
+    "country_name": "Ghana",
+    "date": "2026-05-23",
+    "vibe": "Resilient",
+    "confidence": 0.70,
+    "narrative": "Ghana has emerged from its debt restructuring with cautious but real optimism. The IMF programme is on track, cocoa and gold revenues are recovering, and Accra's entrepreneurial class is active and visible. West Africa's model democracy is proving its institutional durability under pressure.",
+    "source_count": 20
+  },
+  {
+    "country_iso": "BD",
+    "country_name": "Bangladesh",
+    "date": "2026-05-23",
+    "vibe": "Hopeful",
+    "confidence": 0.64,
+    "narrative": "Bangladesh has quietly become one of Asia's most remarkable development stories — garment export growth, rising female workforce participation, and improving health outcomes are visible in the data and on the ground. There are challenges ahead with climate vulnerability, but the direction of travel feels genuinely positive.",
+    "source_count": 18
+  },
+  {
+    "country_iso": "CZ",
+    "country_name": "Czech Republic",
+    "date": "2026-05-23",
+    "vibe": "Hopeful",
+    "confidence": 0.67,
+    "narrative": "The Czech Republic is seeing the benefits of its strong Central European manufacturing base and its deepening integration with Western supply chains. Prague remains one of Europe's most liveable cities, and a new government reform package is drawing cautious praise. The mood is measured but constructive.",
+    "source_count": 21
+  },
+  {
+    "country_iso": "RO",
+    "country_name": "Romania",
+    "date": "2026-05-23",
+    "vibe": "Restless",
+    "confidence": 0.65,
+    "narrative": "Romania is grappling with political instability following contested elections and ongoing concerns about rule of law. Brain drain continues to hollow out professional sectors, and the gap between Bucharest's cosmopolitan energy and rural realities creates a country of two very different emotional temperatures.",
+    "source_count": 20
+  },
+  {
+    "country_iso": "HU",
+    "country_name": "Hungary",
+    "date": "2026-05-23",
+    "vibe": "Divided",
+    "confidence": 0.72,
+    "narrative": "Hungary is deeply polarised — between those who back the government's nationalist economic model and a growing opposition that sees democratic backsliding and EU isolation as existential risks. Budapest hums with political argument. International pressure and domestic loyalty are on a collision course.",
+    "source_count": 23
+  },
+  {
+    "country_iso": "NZ",
+    "country_name": "New Zealand",
+    "date": "2026-05-23",
+    "vibe": "Celebratory",
+    "confidence": 0.78,
+    "narrative": "New Zealand is celebrating — the All Blacks are on a historic unbeaten run, domestic tourism is booming, and a major conservation milestone was announced this week with the rewilding of an entire island ecosystem. There is a natural, unhurried joy to the national mood. It's a good time to be a Kiwi.",
+    "source_count": 25
+  },
+  {
+    "country_iso": "SG",
+    "country_name": "Singapore",
+    "date": "2026-05-23",
+    "vibe": "Proud",
+    "confidence": 0.83,
+    "narrative": "Singapore is marking its place as Asia's pre-eminent financial and innovation hub with quiet but unmistakable confidence. The city-state topped three separate global competitiveness indices this month, and its AI governance framework is being adopted as a model internationally. Small nation, enormous footprint.",
+    "source_count": 29
+  }
+]
